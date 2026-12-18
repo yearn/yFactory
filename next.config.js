@@ -15,7 +15,9 @@ const withBundleAnalyzer = require('@next/bundle-analyzer')({
 });
 
 const config = {
+	...(process.env.CLOUDFLARE_BUILD === 'true' ? {output: 'export'} : {}),
 	images: {
+		unoptimized: process.env.CLOUDFLARE_BUILD === 'true',
 		remotePatterns: [
 			{
 				protocol: 'https',
