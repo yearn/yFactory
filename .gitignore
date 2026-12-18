@@ -35,3 +35,5 @@ _app
 **/public/workbox-*.js.map
 **/public/worker-*.js.map
 
+.wrangler
+out
