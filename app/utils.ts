@@ -9,6 +9,7 @@ export const ALL_VAULTS_FACTORY_CATEGORIES = {
 
 export const ALL_VAULTS_FACTORY_CATEGORIES_KEYS = Object.keys(ALL_VAULTS_FACTORY_CATEGORIES);
 
+// Returns the vault display name with the trailing " yVault" suffix removed.
 export function getVaultName(vault: TYDaemonVault): string {
 	const baseName = vault.name;
 	if (baseName.includes(' yVault')) {
